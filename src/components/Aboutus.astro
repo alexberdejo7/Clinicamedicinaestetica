@@ -1,56 +1,47 @@
+
 ---
 const assets = [
-  { id: 7, image: '/img/assets/instalaciones6.webp', alt: 'Recepcion' },
+  { id: 7, image: '/img/assets/instalaciones6.webp', alt: 'Recepción' },
   { id: 4, image: '/img/assets/instalaciones3.webp', alt: 'Foto 3' },
   { id: 5, image: '/img/assets/instalaciones4.webp', alt: 'Foto 4' },
   { id: 2, image: '/img/assets/instalaciones1.webp', alt: 'Foto 1' },
   { id: 6, image: '/img/assets/instalaciones5.webp', alt: 'Foto 5' },
   { id: 3, image: '/img/assets/instalaciones2.webp', alt: 'Foto 2' },
-  { id: 8, image: '/img/assets/insta9.webp', alt: 'Arte ' },
-  { id: 1, image: '/img/assets/instalaciones.webp', alt: 'Arte ' },
-  { id: 9, image: '/img/assets/insta8.webp', alt: 'Arte ' },
- 
-
+  { id: 8, image: '/img/assets/insta9.webp', alt: 'Arte' },
+  { id: 1, image: '/img/assets/instalaciones.webp', alt: 'Arte' },
+  { id: 9, image: '/img/assets/insta8.webp', alt: 'Arte' },
 ];
 
-const teamMembers = [
-  { id: 1, name: 'Ivette Aviles', role: 'Lic. en Cosmetologia y Estética Corporal', image: '/img/assets/a.webp' },
-  { id: 2, name: 'Sandra López', role: 'Lic. en Nutricion | Manager', image: '/img/assets/b.webp' },
-  // { id: 4, name: 'Karina Galindo', role: 'Manager', image: '/img/assets/o.webp' },
-];
-
-const mainDoctors = [
-  { 
-    id: 1, 
-    name: 'Dra. Jessica Leticia Alcala Jimenez', 
-    role: 'Médico Cirujano, Maestria en Medicina Estetica y Longevidad Y Especialidad en Estetica Facial  Céd. Prof. 11911567 | 13113841 | 14834489',
-    image: '/img/assets/biojess.webp' 
-  },
-  { 
-    id: 2, 
-    name: 'Dra. Lizette Piña Maldonado', 
-    role: 'Médico Cirujano.  Céd. Prof. 11317288 Céd. Prof. Medico Cirujano UAEM | 11317288  Ced Prof. Especialidad Estetica Facial | 15016445  ',
-    image: '/img/assets/logos.webp' 
-  }
-];
+const doctor = {
+  name: 'Dra. Jessica Leticia Alcalá Jiménez',
+  role: 'Médico Cirujano, Maestría en Medicina Estética y Longevidad y Especialidad en Estética Facial',
+  license: 'Céd. Prof. 11911567 | 13113841 | 14834489',
+  image: '/img/assets/biojess.webp'
+};
 ---
 
 <section id="about-us" class="bg-nude-bg w-full overflow-hidden">
   <div class="container mx-auto p-2 sm:p-5 max-w-screen-xl">
     <h2 
-        data-aos="zoom-out"
-        data-aos-duration="1500"
-        class="text-3xl p-4 sm:text-4xl xl:text-5xl font-semibold font-neoteric text-nude-text mt-10 text-center mb-5">
-     Nuestra Experiencia
+      data-aos="zoom-out"
+      data-aos-duration="1500"
+      class="text-3xl p-4 sm:text-4xl xl:text-5xl font-semibold font-neoteric text-nude-text mt-10 text-center mb-5">
+      Nuestra Experiencia
     </h2>
+
     <p 
-        data-aos="zoom-in"
-        data-aos-duration="1500"
-        class="text-xs text-balance p-4 md:text-sm text-nude-text font-poppins leading-relaxed text-center mb-12 lg:max-w-[40rem] mx-auto">
-      Ofrecemos una <span class="font-semibold">experiencia de bienestar exclusiva y personalizada, </span>
+      data-aos="zoom-in"
+      data-aos-duration="1500"
+      class="text-xs text-balance p-4 md:text-sm text-nude-text font-poppins leading-relaxed text-center mb-12 lg:max-w-[40rem] mx-auto">
+      Ofrecemos una 
+      <span class="font-semibold">
+        experiencia de bienestar exclusiva y personalizada,
+      </span>
       diseñada para mejorar tu bienestar y potenciar tu belleza.
-      Nuestra atención es integral y todo el equipo <span class="font-semibold">trabajamos en sinergia para proporcionar la mejor atención </span> y
-      los mejores cuidados centrados en ti.
+      Nuestra atención es integral y está enfocada en proporcionar
+      <span class="font-semibold">
+        la mejor atención y los mejores cuidados centrados en ti.
+      </span>
     </p>
   </div>
 </section>
@@ -58,64 +49,51 @@ const mainDoctors = [
 <div class="bg-nude-bg max-w-full overflow-hidden">
   <div class="container mx-auto p-4 mb-10 sm:p-5 max-w-screen-xl">
     <h2 
-        data-aos="zoom-out"
-        data-aos-duration="1500"
-        class="text-3xl p-4 sm:text-4xl text-center font-neoteric text-nude-text p-4 font-semibold mb-2">
-      Quienes Somos
+      data-aos="zoom-out"
+      data-aos-duration="1500"
+      class="text-3xl p-4 sm:text-4xl text-center font-neoteric text-nude-text font-semibold mb-2">
+      Conoce a Nuestra Especialista
     </h2>
+
     <p 
-        data-aos="zoom-in"
-        data-aos-duration="1500"
-        class="text-xs text-balance p-4 md:text-sm text-nude-text font-poppins leading-relaxed text-center mb-10 lg:max-w-[40rem] mx-auto">
-      Nuestro equipo está conformado por <span class="font-semibold">especialistas apasionados y dedicados</span>, 
-      comprometidos en brindarte una atención personalizada, con el 
-      <span class="font-semibold">objetivo de ayudarte a lograr tus metas</span> de salud y belleza.
+      data-aos="zoom-in"
+      data-aos-duration="1500"
+      class="text-xs text-balance p-4 md:text-sm text-nude-text font-poppins leading-relaxed text-center mb-10 lg:max-w-[40rem] mx-auto">
+      Comprometida en brindarte una 
+      <span class="font-semibold">
+        atención especializada y personalizada,
+      </span>
+      con el objetivo de ayudarte a lograr tus metas de salud, 
+      bienestar y belleza.
     </p>
 
-    {/* Sección de doctoras principales */}
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-8 mb-16 max-w-4xl mx-auto">
-      {mainDoctors.map(doctor => (
-        <div class="text-center">
-          <img 
-              src={doctor.image} 
-              alt={doctor.name} 
-              data-aos="zoom-in"
-              data-aos-duration="1500"
-              class="w-40 h-40 md:w-64 md:h-64 lg:h-72 lg:w-72 rounded-full mx-auto mb-4 shadow-md shadow-gray-300 object-cover object-top border border-nude-text" 
-              loading="lazy"
-          />
-          <p class="font-medium text-nude-text font-montserrat text-sm md:text-base mb-1">{doctor.name}</p>
-          <p class="text-gray-600 font-montserrat text-xs md:text-sm">{doctor.role}</p>
-        </div>
-      ))}
-    </div>
+    {/* Doctora principal */}
+    <div class="flex justify-center mb-16 max-w-4xl mx-auto">
+      <div class="text-center w-full max-w-lg mx-auto">
+        <img 
+          src={doctor.image} 
+          alt={doctor.name} 
+          data-aos="zoom-in"
+          data-aos-duration="1500"
+          class="w-40 h-40 md:w-64 md:h-64 lg:h-72 lg:w-72 rounded-full mx-auto mb-4 shadow-md shadow-gray-300 object-cover object-top border border-nude-text"
+          loading="lazy"
+        />
 
-    {/* Separador */}
-    <div class="w-32 h-0.5 bg-nude-text mx-auto mb-8"></div>
-    <h3 class="text-2xl sm:text-3xl w-full text-center font-neoteric text-nude-text font-semibold mb-8">
-      Staff
-    </h3>
+        <p class="font-medium text-nude-text font-montserrat text-sm md:text-base mb-2">
+          {doctor.name}
+        </p>
 
-    {/* Resto del equipo */}
-    <div class="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-2 gap-3 lg:gap-y-10">
-      {teamMembers.map(member => (
-        <div class="text-center">
-          <img 
-              src={member.image} 
-              alt={member.name} 
-              data-aos="zoom-in"
-              data-aos-duration="1500"
-              class="w-24 h-24 border border-nude-text md:w-48 md:h-48 lg:h-52 lg:w-52 rounded-full mx-auto mb-4 shadow-md shadow-gray-300 object-cover object-top max-w-full" 
-              loading="lazy"
-          />
-          <p class="font-medium text-nude-text font-montserrat text-sm md:text-base mb-1">{member.name}</p>
-          <p class="text-gray-600 font-montserrat text-xs break-words md:text-sm">{member.role}</p>
-        </div>
-      ))}
+        <p class="text-gray-600 font-montserrat text-xs md:text-sm leading-relaxed">
+          {doctor.role}
+        </p>
+
+        <p class="text-gray-600 font-montserrat text-xs md:text-sm mt-2">
+          {doctor.license}
+        </p>
+      </div>
     </div>
   </div>
 </div>
-
 
 <div class="mb-5 mt-7 w-full overflow-hidden bg-nude-bg">
   <div class="container mx-auto p-3 sm:p-5 max-w-screen-xl">
@@ -127,9 +105,14 @@ const mainDoctors = [
     </h2>
     
     <p class="text-xs text-balance p-4 md:text-sm text-nude-text font-poppins leading-relaxed text-center mb-10 lg:max-w-[40rem] mx-auto">
-      Descubre nuestras <span class="font-semibold">modernas y relajantes instalaciones</span>, 
+      Descubre nuestras 
+      <span class="font-semibold">
+        modernas y relajantes instalaciones,
+      </span>
       diseñadas para ofrecerte los mejores cuidados en un entorno de 
-      <span class="font-semibold">confianza plena y tranquilidad.</span>
+      <span class="font-semibold">
+        confianza plena y tranquilidad.
+      </span>
     </p>
 
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6 auto-rows-[300px]">
@@ -152,6 +135,7 @@ const mainDoctors = [
               class="w-full h-full object-cover transition-all duration-700 group-hover:scale-110"
               loading={index > 2 ? "lazy" : "eager"}
             />
+
             <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
           </div>
         </div>
